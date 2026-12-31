@@ -1,0 +1,12 @@
+com.example.mynotes
+id btnAddNote
+id btnSaveNote
+id etNoteDescription
+id etNoteTitle
+id llNotesContainer
+id tvAppTitle
+id tvEmptyMessage
+id tvScreenTitle
+layout activity_add_note
+layout activity_main
+string app_name

@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.example.mynotes.app-debug-19:/layout_activity_add_note.xml.flat",
+        "source": "com.example.mynotes.app-main-21:/layout/activity_add_note.xml"
+    },
+    {
+        "merged": "com.example.mynotes.app-debug-19:/layout_activity_main.xml.flat",
+        "source": "com.example.mynotes.app-main-21:/layout/activity_main.xml"
+    }
+]

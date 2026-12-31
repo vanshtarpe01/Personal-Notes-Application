@@ -1,0 +1,7 @@
+com.example.mynotes.app-pngs-0 D:\Personal Notes Application\app\build\generated\res\pngs\debug
+com.example.mynotes.app-updated_navigation_xml-1 D:\Personal Notes Application\app\build\generated\updated_navigation_xml\debug
+com.example.mynotes.app-packageDebugResources-2 D:\Personal Notes Application\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.mynotes.app-packageDebugResources-3 D:\Personal Notes Application\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.mynotes.app-debug-4 D:\Personal Notes Application\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.mynotes.app-debug-5 D:\Personal Notes Application\app\src\debug\res
+com.example.mynotes.app-main-6 D:\Personal Notes Application\app\src\main\res
